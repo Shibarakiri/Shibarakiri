@@ -29,7 +29,8 @@ Student at 42, I am learning to program in C through hands-on projects: programm
 |---------|-------------|--------|
 | [libft](https://github.com/Shibarakiri/libft) | Reimplementation of standard C library functions | Completed |
 | [ft_printf](https://github.com/Shibarakiri/ft_printf/) | Reimplementation of the `printf` function in C | Completed |
-| get_next_line | Reading a line from a file descriptor safely in C | Working |
+| [get_next_line](https://github.com/Shibarakiri/get_next_line) | Reading a line from a file descriptor safely in C | Completed |
+| push_swap | Sorting data on a stack using a limited set of operations in C | Working |
  
 ## Contact
  
