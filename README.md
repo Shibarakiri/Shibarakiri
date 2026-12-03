@@ -1,6 +1,6 @@
 # Shibarakiri
 
-![](yoru1.png)
+![](yoru1.jpg)
  
 Student at 42, learning software development with a focus on system programming and the C language.
  
